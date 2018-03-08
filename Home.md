@@ -1,6 +1,6 @@
 # ciflastic wiki
 
-## memorable search queries from kibana
+## memorable queries in kibana
 
 * score by proximity to the c parameter
 
